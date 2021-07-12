@@ -1,8 +1,6 @@
 | [Back to README.MD](../README.md)
 | ---------------------------------------------------- |
 
-# Container Registry
-
 The following services are selected for further discussion with the team so that they can decide the best option for this project:
 
 * [GitHub Packages Registry](#GitHub-Packages-Registry)
