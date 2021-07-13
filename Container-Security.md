@@ -1,11 +1,11 @@
-| [Back to README.MD](../README.md)
+| [Back to README.MD](https://github.com/rlennon/mscplacprj2021/blob/main/README.md)
 | ---------------------------------------------------- |
 
 In order to secure the software supply chain from possible attacks, the container requires security protection. 
-Anchore Open Source tool GitHub actions integration will add continuous compliance to the devlopment tool chain.
-This action invokes the grype scanner and returning the vulnerabilities found, and optionally fail if found a vulnerability with a configurable severity level.
+Anchore Open Source tool GitHub actions integration will add continuous compliance to the development toolchain.
+This action invokes the grype scanner and returning the vulnerabilities found, and optionally fails if found a vulnerability with a configurable severity level.
 
-As per the providers documents, When using in the workflow this action quickly verify files or containers' content after a build and before pushing, allowing PRs, or deploying updates.
+As per the providers' documents, When using in the workflow this action quickly verifies files or containers' content after a build and before pushing, allowing PRs, or deploying updates.
 
 ## Benefits
 
