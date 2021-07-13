@@ -1,6 +1,3 @@
-| [Back to README.MD](https://github.com/rlennon/mscplacprj2021/blob/main/README.md)
-| ---------------------------------------------------- |
-
 In order to secure the software supply chain from possible attacks, the container requires security protection. 
 Anchore Open Source tool GitHub actions integration will add continuous compliance to the development toolchain.
 This action invokes the grype scanner and returning the vulnerabilities found, and optionally fails if found a vulnerability with a configurable severity level.
