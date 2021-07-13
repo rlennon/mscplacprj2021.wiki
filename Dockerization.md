@@ -1,4 +1,4 @@
-| [Back to README.MD](../README.md)
+| [Back to README.MD](https://github.com/rlennon/mscplacprj2021/blob/main/README.md)
 | ---------------------------------------------------- |
 
 # Dockerrizing the Application
@@ -8,7 +8,7 @@ and publishing the Docker image in Private DockerHub Repository.
 
 ## Dockerization
 
-It uses a multi-step process to Dockerize the application for reasons such as no particular information regarding type of the application and tools involved.
+It uses a multi-step process to Dockerize the application for reasons such as no particular information regarding the type of the application and tools involved.
 The Dockerfile contains in the root directory works for Java with Maven build.
 
 ### Step-1
@@ -29,18 +29,18 @@ The Dockerfile contains in the root directory works for Java with Maven build.
 
 1. docker build -t app . (build an application named app in the current directory, -t specifies the image tag with a default value 'latest')
 2. docker images (display all images in the local docker engine)
-3. docker run -i app (run the application in interactive mode: STDIN remains attached to the terminal)
+3. docker run -i app (run the application in an interactive mode: STDIN remains attached to the terminal)
 
 ## Publishing the Docker image in Private DockerHub Repository
 
-This project has enabled the feature of publishing the Docker Image build to a private DockerHub repository as part of CI/CD pipeline.
+This project has enabled the feature of publishing the Docker Image build to a private DockerHub repository as part of the CI/CD pipeline.
 
 ### Requirements
 Follow the below steps if not having a private DockerHub Repository.
 1. Create a DockerHUub Account with a Unique ID by visiting [DockerHub](https://hub.docker.com/) and following the steps. 
-2. Login to the account 
+2. log in to the account 
 3. Click Repositories and click create new
-4. Fill the fields for user ID, project name, optional description, and Check Private.
+4. Fill the fields for user ID, project name, an optional description, and Check Private.
 5. From [Account Security](https://hub.docker.com/settings/security) create New Access Token for GitHub by following the instructions there. The token created must be saved for future use.
 6. In GitHub goto the settings of the project Repository and click Secrets and create new Repository Secrets:
     * DOCKER_USERNAME (Value = DockerHub user ID), 
