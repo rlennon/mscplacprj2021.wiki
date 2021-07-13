@@ -1,6 +1,3 @@
-| [Back to README.MD](https://github.com/rlennon/mscplacprj2021/blob/main/README.md)
-| ---------------------------------------------------- |
-
 Our team agreed to follow Git Flow branching strategy after discussing other options as it is a widely used workflow strategy by organizations that have a scheduled release cycle. This document contains the working details of the workflow.
 
 ## The Main Branches
