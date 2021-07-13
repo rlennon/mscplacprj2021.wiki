@@ -1,6 +1,3 @@
-| [Back to README.MD](https://github.com/rlennon/mscplacprj2021/blob/main/README.md)
-| ---------------------------------------------------- |
-
 # Dockerrizing the Application
 
 This document contains information regarding the process of Dockerizing the application, run the application locally, 
