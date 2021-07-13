@@ -1,4 +1,4 @@
-| [Back to README.MD](../README.md)
+| [Back to README.MD](https://github.com/rlennon/mscplacprj2021/blob/main/README.md)
 | ---------------------------------------------------- |
 
 The following services are selected for further discussion with the team so that they can decide the best option for this project:
@@ -9,10 +9,10 @@ The following services are selected for further discussion with the team so that
 * [AWS ECR](#AWS-ECR)
 * [Azure Container Registry](#Azure-Container-Registry)
 <!-- * [JFrog Artifactory](#JFrog-Artifactory) -->
-After discussion our team has decided to choose Docker Hub private repository to store the builds for this project based on factors  such as cost, easiness of creating and managing, security concerns.
+After discussion, our team has decided to choose Docker Hub private repository to store the builds for this project based on factors such as cost, easiness of creating and managing, security concerns.
 ## GitHub Packages Registry
 
-Among the supported GitHub Packages registries Container Regsitry can be considered.
+Among the supported GitHub Packages registries, Container Registry can be considered.
 ### Container Registry
 
 * store and manage Docker and OCI images
@@ -60,7 +60,7 @@ Among the supported GitHub Packages registries Container Regsitry can be conside
 * A managed, private Docker registry service based on the open-source Docker Registry 2.0
 * Automated Image builds
 * Supported images and artifacts
-* Free account possiblities
+* Free account possibilities
 
 [More Detils](https://docs.microsoft.com/en-us/azure/container-registry/)
 
