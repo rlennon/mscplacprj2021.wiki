@@ -8,8 +8,11 @@
 * [Branching Strategy](https://github.com/rlennon/mscplacprj2021/wiki/Branching-Strategy)
 * [Deployment Diagram](https://github.com/rlennon/mscplacprj2021/wiki/Deployment-Diagram)
 
+## Container
 * [Dockerization](https://github.com/rlennon/mscplacprj2021/wiki/Dockerization)
 * [Container Registry](https://github.com/rlennon/mscplacprj2021/wiki/Container-Registry)
+
+## Security
 * [Container Security](https://github.com/rlennon/mscplacprj2021/wiki/Container-Security)
 * [Security](https://github.com/rlennon/mscplacprj2021/wiki/Security)
 
