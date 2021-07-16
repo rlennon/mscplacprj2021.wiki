@@ -16,11 +16,11 @@
 * [Dockerization](https://github.com/rlennon/mscplacprj2021/wiki/Dockerization)
 * [Container Registry](https://github.com/rlennon/mscplacprj2021/wiki/Container-Registry)
 
-## Static Code Analysis
-
 ## Security
 * [Container Security](https://github.com/rlennon/mscplacprj2021/wiki/Container-Security)
 * [Security](https://github.com/rlennon/mscplacprj2021/wiki/Security)
+
+## Static Code Analysis
 
 ## Research into AWS and Infrastructure Tools
 * [Proposed Infrastructure Tools - Resources for DevOps](https://github.com/rlennon/mscplacprj2021/wiki/Proposed-Infrastructure-Tools-Resources-for-DevOps)
