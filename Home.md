@@ -1,4 +1,5 @@
 # Welcome to the mscplacprj2021 wiki!
+#### Authors: Sharon, Sunoj
 
 ## Agile 
 * [Definition of Done](https://github.com/rlennon/mscplacprj2021/wiki/Definition-of-Done)
