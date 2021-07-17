@@ -1,5 +1,10 @@
+# Git Flow Workflow
+
 Our team agreed to follow Git Flow branching strategy after discussing other options as it is a widely used workflow strategy by organizations that have a scheduled release cycle. This document contains the working details of the workflow.
 
+![Source: [zepel](Vikash Koushik,https://zepel.io/blog/5-git-workflows-to-improve-development/#:~:text=%205%20Git%20workflows%20and%20branching%20strategy%20you,Develop%20Branch%0AThis...%204%20Git%20Fork%20Workflow%20More%20)](https://github.com/rlennon/mscplacprj2021/blob/main/images/gitflow.PNG)
+
+[Source: zepel](https://zepel.io/blog/5-git-workflows-to-improve-development/#:~:text=%205%20Git%20workflows%20and%20branching%20strategy%20you,Develop%20Branch%0AThis...%204%20Git%20Fork%20Workflow%20More%20)
 ## The Main Branches
 The following are the main branches for the central repository of the project.
 
