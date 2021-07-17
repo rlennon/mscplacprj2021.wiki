@@ -10,6 +10,8 @@
 
 ## Branching Strategy
 * [Branching Strategy](https://github.com/rlennon/mscplacprj2021/wiki/Branching-Strategy)
+
+## CI/CD Pipeline
 * [Deployment Diagram](https://github.com/rlennon/mscplacprj2021/wiki/Deployment-Diagram)
 
 ## Code Coverage
