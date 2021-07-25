@@ -1,3 +1,5 @@
+Authors: Sharon, Sunoj
+
 # Dockerrizing the Application
 
 This document contains information regarding the process of Dockerizing the application, run the application locally, 
