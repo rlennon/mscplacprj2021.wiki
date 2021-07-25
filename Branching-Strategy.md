@@ -1,3 +1,4 @@
+Authors: Sharon, Sunoj
 # Git Flow Workflow
 
 Our team agreed to follow Git Flow branching strategy after discussing other options as it is a widely used workflow strategy by organizations that have a scheduled release cycle. This document contains the working details of the workflow.
