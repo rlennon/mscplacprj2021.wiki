@@ -1,3 +1,5 @@
+Authors: Sharon, Sunoj
+
 The team has agreed on the following about when a user story is ready to be taken into a sprint wherever appropriate:
 * The user story is a part of an Epic identified by a label/labels
 * The user story is clear
