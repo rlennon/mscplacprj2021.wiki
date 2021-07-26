@@ -15,6 +15,14 @@
 ### Tools
 * Github Actions
 * Stand-up Alice
+* Poker Planner
+* Codacy
+* Jacoco
+* Java
+* Maven
+* Docker
+* junit
+* Dockerhub
 
 ## Project Specifications
 CI/CD Pipeline 
