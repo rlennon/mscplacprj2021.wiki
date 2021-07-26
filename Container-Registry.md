@@ -1,3 +1,5 @@
+Authors: Sharon, Sunoj
+
 The following services are selected for further discussion with the team so that they can decide the best option for this project:
 
 * [GitHub Packages Registry](#GitHub-Packages-Registry)
