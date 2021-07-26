@@ -21,6 +21,7 @@
 * [Container Registry](https://github.com/rlennon/mscplacprj2021/wiki/Container-Registry)
 
 ## Security
+* [Codacy Security Scan](https://github.com/rlennon/mscplacprj2021/wiki/Codacy-Security-Scan)
 * [Container Security](https://github.com/rlennon/mscplacprj2021/wiki/Container-Security)
 * [Security](https://github.com/rlennon/mscplacprj2021/wiki/Security)
 
