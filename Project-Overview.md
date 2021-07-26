@@ -1,10 +1,10 @@
-## Team
+## Team Sunoj & Sharon
 * Structure
 * Communication
 * Branching Strategy
 
 ## Methodology
-### Agile
+### Agile - Sharon
 * Ceremonies
 > * Backlog Refinement
 > * Sprint Planning
@@ -12,7 +12,7 @@
 > * Sprint Review
 > * Sprint Retrospective
 * Scrum Master Rotation
-### Tools
+### Tools - Sunoj
 * Github Actions
 * Stand-up Alice
 * Poker Planner
@@ -24,14 +24,14 @@
 * junit
 * Dockerhub
 
-## Project Specifications
+## Project Specifications - Sunoj
 CI/CD Pipeline 
 ![Deployment Diagram](https://github.com/rlennon/mscplacprj2021/blob/main/images/DeploymentDiagram.png)
 
-## Open Items/Issues
+## Open Items/Issues - Sunoj & Sharon
 * Local Static Code Analysis
 * Code to spin up new pipeline
 
-## Demo
+## Demo - Sunoj & Sharon
 
 
