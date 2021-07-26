@@ -12,6 +12,7 @@
 * [Branching Strategy](https://github.com/rlennon/mscplacprj2021/wiki/Branching-Strategy)
 
 ## CI/CD Pipeline
+* [CI-CD Process](https://github.com/rlennon/mscplacprj2021/wiki/CI-CD-Process)
 * [Deployment Diagram](https://github.com/rlennon/mscplacprj2021/wiki/Deployment-Diagram)
 
 ## Code Coverage
