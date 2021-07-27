@@ -24,7 +24,10 @@ The Dockerfile contains in the root directory works for Java with Maven build.
 * docker images
 * docker run -i app
 
-Note: for linux systems, it may require to use sudo docker build -t app .
+## Note: 
+
+1. for linux systems, it may require to use (sudo docker build -t app .).
+2. replace app with placementproject for running the java app for this project.
 
 ### Explanation of the Commands
 
