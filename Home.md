@@ -14,6 +14,7 @@
 ## CI/CD Pipeline
 * [CI-CD Process](https://github.com/rlennon/mscplacprj2021/wiki/CI-CD-Process)
 * [Deployment Diagram](https://github.com/rlennon/mscplacprj2021/wiki/Deployment-Diagram)
+* [Workflow Template](https://github.com/rlennon/mscplacprj2021/wiki/Workflow-Template)
 
 ## Code Coverage
 * [Jacoco For Code Coverage](https://github.com/rlennon/mscplacprj2021/wiki/Jacoco-For-Code-Coverage)
