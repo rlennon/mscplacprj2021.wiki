@@ -1,4 +1,5 @@
-<Draft Document>
+# Code-Coverage
+The first job of the workflow is to generate a code coverage report using [jacoco-badge-generator](https://github.com/marketplace/actions/jacoco-badge-generator). The generated report can be accessed from the target folder of this repository, and a badge generated will be there, if any, in the .github/badges folder. 
 
 # Codacy Security Scan
 The GitHub Actions Workflow contains scripts for checks out code, performs a Codacy security scan, and integrates the results with the GitHub Advanced Security code scanning feature.
@@ -7,12 +8,14 @@ The Scan takes place when pushing events on the main and the 'develop' branches 
 
 The workflow actions fail when any vulnerabilities are found in the scan and the team will be notified.
 
-# Anchore Container Scan
+# Docker Build, Scan, Push
+
+## Anchore Container Scan
 Before pushing the Docker image to the private DockerHub repository scripts for [Anchore Container Scan](https://github.com/marketplace/actions/anchore-container-scan) will be executed. 
 
 This action invokes the grype scanner and returning the vulnerabilities found, and optionally fails if found a vulnerability with a configurable severity level. Again notification will be sent to the team in the event of a failure.
 
-# Publishing the Docker image in Private DockerHub Repository
+## Publishing the Docker image in Private DockerHub Repository
 
 This project has enabled the feature of publishing the Docker Image build to a private DockerHub repository as part of the CI/CD pipeline. This part of the workflow script is adapted from [Build and push Docker images](https://github.com/marketplace/actions/build-and-push-docker-images).
 
