@@ -12,17 +12,19 @@
 > * Sprint Review
 > * Sprint Retrospective
 * Scrum Master Rotation
-### Tools - Sunoj
+### Tools - Sunoj & Sharon
 * Github Actions
-* Stand-up Alice
-* Poker Planner
+* Dockerhub
+* Docker
 * Codacy
 * Jacoco
+* Javadoc
+* Stand-up Alice
+* Poker Planner
 * Java
 * Maven
-* Docker
 * junit
-* Dockerhub
+
 
 ## Project Specifications - Sunoj
 CI/CD Pipeline 
